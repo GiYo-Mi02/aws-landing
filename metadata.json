@@ -1,0 +1,6 @@
+{
+  "name": "AWS Learning Club - Heron",
+  "description": "The official coastal-tech web platform for the AWS Learning Club - Heron, an AWS-recognized student organization dedicated to cloud computing, tech leadership, and continuous building.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
